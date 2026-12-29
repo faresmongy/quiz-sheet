@@ -10,7 +10,7 @@ shuffles the choices, builds a second sheet with the same questions in another
 order, and writes the answer key from the shuffled sheet, so the key cannot
 disagree with what is printed.
 
-Python 3.9 or newer. Nothing else to install.
+Python 3.10 or newer. Nothing else to install.
 
 ## Screenshots
 
@@ -135,7 +135,7 @@ python -m unittest discover
 enforces, the shuffle and its reproducibility, that the key's letter always
 points at the correct choice as printed, that variants differ, that every
 question and choice is escaped, that the output contains no external resource,
-and the CLI's exit codes and file names. The same tests run on Python 3.9 to
+and the CLI's exit codes and file names. The same tests run on Python 3.10 to
 3.12 in `.github/workflows/tests.yml`.
 
 ## What it does not do

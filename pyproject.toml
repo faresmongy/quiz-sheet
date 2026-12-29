@@ -7,7 +7,7 @@ name = "quiz-sheet"
 version = "1.0.0"
 description = "Turn a CSV question bank into a printable quiz and answer key."
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [{ name = "Fares Mongy", email = "fmongy9@gmail.com" }]
 keywords = ["education", "quiz", "worksheet", "teachers", "print"]
