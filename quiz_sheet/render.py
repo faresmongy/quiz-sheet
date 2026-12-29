@@ -163,7 +163,7 @@ def _questions(quiz: Quiz, meta: SheetMeta) -> str:
         question = item.question
         marks = ""
         if question.marks != 1:
-            marks = f'<span class="marks">({_number(question.marks)})</span>'
+            marks = f' <span class="marks">({_number(question.marks)})</span>'
         choices = "".join(
             f'<span class="choice"><span class="label">{escape(choice_label(position, meta.labels))})</span>'
             f"{escape(choice)}</span>"
@@ -171,7 +171,7 @@ def _questions(quiz: Quiz, meta: SheetMeta) -> str:
         )
         parts.append(
             '<li class="question">'
-            f'<p class="prompt"><span class="number">{number}.</span>{escape(question.text)} {marks}</p>'
+            f'<p class="prompt"><span class="number">{number}.</span>{escape(question.text)}{marks}</p>'
             f'<div class="choices">{choices}</div>'
             "</li>"
         )
