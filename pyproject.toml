@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quiz-sheet"
+version = "1.0.0"
+description = "Turn a CSV question bank into a printable quiz and answer key."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Fares Mongy", email = "fmongy9@gmail.com" }]
+keywords = ["education", "quiz", "worksheet", "teachers", "print"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Education",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Education",
+]
+
+[project.scripts]
+quiz-sheet = "quiz_sheet.cli:main"
+
+[tool.setuptools]
+packages = ["quiz_sheet"]
